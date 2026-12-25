@@ -10,9 +10,9 @@ from src.config import PROC, OUT, DMG_TYPES
 from src import scaling as sc
 from src.optimize import Context, load_boss, load_weapons, run_optimization, blessing_from_file, leaderboard, by_category, rank_shift
 
-st.set_page_config(page_title="Boss-aware Elden Ring builds", layout="wide")
-st.title("Boss-aware build optimizer")
-st.caption("Proxy model on public data - estimates, not in-game numbers. See README for assumptions.")
+st.set_page_config(page_title="Pareto Ring", page_icon="💍", layout="wide")
+st.title("Pareto Ring")
+st.caption("Boss-aware Elden Ring build optimizer. Unofficial fan project. Proxy model on public data: estimates, not in-game numbers. See the README for assumptions.")
 
 if not (PROC / "bosses_clean.csv").exists():
     st.error("Run the data pipeline first (python -m src.clean)."); st.stop()
