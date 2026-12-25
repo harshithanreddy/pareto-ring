@@ -1,0 +1,9 @@
+weapon,infusion,upgrade,str,dex,int,fai,two_hand,calc_total_ar,calc_plus0,note
+Short Spear,Standard,25,40,40,10,10,0,447,158.0,set the calculator to +25; max upgrade shown should be +25
+Parrying Dagger,Standard,25,40,40,10,10,0,321,112.0,set the calculator to +25; max upgrade shown should be +25
+Zamor Curved Sword,Standard,25,40,40,10,10,0,599,193.0,set the calculator to +25; max upgrade shown should be +25
+Ornamental Straight Sword,Standard,25,40,40,10,10,0,429,142.0,set the calculator to +25; max upgrade shown should be +25
+Moonveil,Standard,10,40,40,40,10,0,654,219.0,set the calculator to +10; max upgrade shown should be +10
+Dark Moon Greatsword,Standard,10,40,40,40,10,0,741,248.0,set the calculator to +10; max upgrade shown should be +10
+Bastard's Stars,Standard,10,40,40,40,10,0,629,208.0,set the calculator to +10; max upgrade shown should be +10
+Blade Of Calling,Standard,10,40,40,10,40,0,481,159.0,set the calculator to +10; max upgrade shown should be +10

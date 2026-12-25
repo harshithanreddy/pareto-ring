@@ -1,0 +1,43 @@
+weapon,infusion,upgrade,str,dex,int,fai,two_hand,calc_total_ar
+Serpent-god's Curved Sword,Standard,0,20,20,10,10,0,136.0
+Serpent-god's Curved Sword,Standard,0,40,40,10,10,0,159.0
+Serpent-god's Curved Sword,Standard,0,60,60,10,10,0,176.0
+Short Spear,Standard,0,20,20,10,10,0,136.0
+Short Spear,Standard,0,40,40,10,10,0,158.0
+Short Spear,Standard,0,60,60,10,10,0,176.0
+Zamor Curved Sword,Standard,0,20,20,10,10,0,162.0
+Zamor Curved Sword,Standard,0,40,40,10,10,0,193.0
+Zamor Curved Sword,Standard,0,60,60,10,10,0,217.0
+Parrying Dagger,Standard,0,20,20,10,10,0,94.0
+Parrying Dagger,Standard,0,40,40,10,10,0,112.0
+Parrying Dagger,Standard,0,60,60,10,10,0,126.0
+Ornamental Straight Sword,Standard,0,20,20,10,10,0,122.0
+Ornamental Straight Sword,Standard,0,40,40,10,10,0,142.0
+Ornamental Straight Sword,Standard,0,60,60,10,10,0,157.0
+Rotten Greataxe,Standard,0,30,20,10,10,0,200.0
+Rotten Greataxe,Standard,0,40,40,10,10,0,229.0
+Rotten Greataxe,Standard,0,60,60,10,10,0,255.0
+Moonveil,Standard,0,20,20,23,10,0,195.0
+Moonveil,Standard,0,40,40,40,10,0,219.0
+Moonveil,Standard,0,60,60,60,10,0,228.0
+Dark Moon Greatsword,Standard,0,20,20,38,10,0,235.0
+Dark Moon Greatsword,Standard,0,40,40,40,10,0,248.0
+Dark Moon Greatsword,Standard,0,60,60,60,10,0,269.0
+Bastard's Stars,Standard,0,20,22,22,10,0,185.0
+Bastard's Stars,Standard,0,40,40,40,10,0,208.0
+Bastard's Stars,Standard,0,60,60,60,10,0,227.0
+Coded Sword,Standard,0,10,10,10,20,0,117.0
+Coded Sword,Standard,0,10,10,10,40,0,138.0
+Coded Sword,Standard,0,10,10,10,60,0,153.0
+Blade Of Calling,Standard,0,20,20,10,20,0,109.0
+Blade Of Calling,Standard,0,40,40,10,40,0,159.0
+Blade Of Calling,Standard,0,60,60,10,60,0,174.0
+Cipher Pata,Standard,0,10,10,10,30,0,121.0
+Cipher Pata,Standard,0,10,10,10,40,0,130.0
+Cipher Pata,Standard,0,10,10,10,60,0,142.0
+Ordovis's Greatsword,Standard,0,25,20,10,20,0,218.0
+Ordovis's Greatsword,Standard,0,40,40,10,40,0,243.0
+Ordovis's Greatsword,Standard,0,60,60,10,60,0,267.0
+Rotten Crystal Sword,Standard,0,20,20,20,10,0,193.0
+Rotten Crystal Sword,Standard,0,40,40,40,10,0,214.0
+Rotten Crystal Sword,Standard,0,60,60,60,10,0,231.0

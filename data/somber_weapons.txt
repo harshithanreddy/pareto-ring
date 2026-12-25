@@ -1,0 +1,9 @@
+﻿# Somber weapons (+10 max, cannot be infused). Verify each in the calculator.
+Dragonscale Blade
+Hand of Malenia
+Meteoric Ore Blade
+Moonveil
+Dark Moon Greatsword
+Bastard's Stars
+Blade of Calling
+

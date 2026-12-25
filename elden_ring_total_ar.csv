@@ -1,0 +1,43 @@
+set,weapon,str,dex,int,fai,arc,upgrade_level,two_handed,total_ar
+1,Serpent-god's Curved Sword,20,20,10,10,10,0,False,136
+2,Serpent-god's Curved Sword,40,40,10,10,10,0,False,159
+3,Serpent-god's Curved Sword,60,60,10,10,10,0,False, 176
+1,Short Spear,20,20,10,10,10,0,False,136
+2,Short Spear,40,40,10,10,10,0,False,158
+3,Short Spear,60,60,10,10,10,0,False,176
+1,Zamor Curved Sword,20,20,10,10,10,0,False,162
+2,Zamor Curved Sword,40,40,10,10,10,0,False,193
+3,Zamor Curved Sword,60,60,10,10,10,0,False,217
+1,Parrying Dagger,20,20,10,10,10,0,False,94
+2,Parrying Dagger,40,40,10,10,10,0,False,112
+3,Parrying Dagger,60,60,10,10,10,0,False, 126
+1,Ornamental Straight Sword,20,20,10,10,10,0,False,122
+2,Ornamental Straight Sword,40,40,10,10,10,0,False,142
+3,Ornamental Straight Sword,60,60,10,10,10,0,False,157
+1,Rotten Greataxe,30,20,10,10,10,0,False,200
+2,Rotten Greataxe,40,40,10,10,10,0,False,229
+3,Rotten Greataxe,60,60,10,10,10,0,False,255
+1,Moonveil,20,20,23,10,10,0,False,153
+2,Moonveil,40,40,40,10,10,0,False,149
+3,Moonveil,60,60,60,10,10,0,False, 159
+1,Dark Moon Greatsword,20,20,38,10,10,0,False,235
+2,Dark Moon Greatsword,40,40,40,10,10,0,False,143
+3,Dark Moon Greatsword,60,60,60,10,10,0,False,269
+1,Bastard's Stars,20,22,22,10,10,0,False,185
+2,Bastard's Stars,40,40,40,10,10,0,False,208
+3,Bastard's Stars,60,60,60,10,10,0,False,227
+1,Coded Sword,10,10,10,20,10,0,False,117
+2,Coded Sword,10,10,10,40,10,0,False,51
+3,Coded Sword,10,10,10,60,10,0,False,153
+1,Blade of Calling,20,20,10,20,10,0,False,109
+2,Blade of Calling,40,40,10,40,10,0,False,159
+3,Blade of Calling,60,60,10,60,10,0,False,174
+1,Cipher Pata,10,10,10,30,10,0,False,121
+2,Cipher Pata,10,10,10,40,10,0,False,130
+3,Cipher Pata,10,10,10,60,10,0,False,142
+1,Ordovis's Greatsword,25,20,10,20,10,0,False,218
+2,Ordovis's Greatsword,40,40,10,40,10,0,False,149
+3,Ordovis's Greatsword,60,60,10,60,10,0,False,153
+1,Rotten Crystal Sword,20,20,20,10,10,0,False,193
+2,Rotten Crystal Sword,40,40,40,10,10,0,False,214
+3,Rotten Crystal Sword,60,60,60,10,10,0,False,231

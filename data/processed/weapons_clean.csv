@@ -1,0 +1,306 @@
+name,category,weight,dlc,atk_phy,atk_mag,atk_fire,atk_ligh,atk_holy,scl_str,req_str,scl_dex,req_dex,scl_int,req_int,scl_fai,req_fai,scl_arc,req_arc
+Academy Glintstone Staff,Glintstone Staff,3.0,False,25.0,0.0,0.0,0.0,0.0,E,6.0,-,0.0,B,28.0,-,0.0,-,0.0
+Alabaster Lord's Sword,Greatsword,8.0,False,128.0,38.0,0.0,0.0,0.0,D,16.0,E,12.0,D,18.0,-,0.0,-,0.0
+Albinauric Bow,Bow,4.5,False,82.0,0.0,0.0,0.0,0.0,E,7.0,D,18.0,-,0.0,-,0.0,-,0.0
+Albinauric Staff,Glintstone Staff,2.5,False,17.0,0.0,0.0,0.0,0.0,E,6.0,-,0.0,D,10.0,-,0.0,C,12.0
+Antspur Rapier,Thrusting Sword,3.0,False,98.0,0.0,0.0,0.0,0.0,D,10.0,D,20.0,-,0.0,-,0.0,-,0.0
+Arbalest,Crossbow,6.0,False,69.0,0.0,0.0,0.0,0.0,-,18.0,-,12.0,-,0.0,-,0.0,-,0.0
+Astrologer's Staff,Glintstone Staff,3.0,False,25.0,0.0,0.0,0.0,0.0,E,7.0,-,0.0,C,16.0,-,0.0,-,0.0
+Axe Of Godfrey,Colossal Weapon,18.0,False,165.0,0.0,0.0,0.0,0.0,D,42.0,D,14.0,-,0.0,-,0.0,-,0.0
+Axe Of Godrick,Greataxe,11.0,False,142.0,0.0,0.0,0.0,0.0,D,34.0,D,22.0,-,0.0,-,0.0,-,0.0
+Azur's Glintstone Staff,Glintstone Staff,4.0,False,24.0,0.0,0.0,0.0,0.0,D,10.0,-,0.0,B,52.0,-,0.0,-,0.0
+Banished Knight's Greatsword,Greatsword,10.0,False,142.0,0.0,0.0,0.0,0.0,D,17.0,-,0.0,-,0.0,-,0.0,-,0.0
+Banished Knight's Halberd,Halberd,8.0,False,125.0,0.0,0.0,0.0,0.0,D,14.0,D,12.0,-,0.0,-,0.0,-,0.0
+Bastard Sword,Greatsword,9.0,False,138.0,0.0,0.0,0.0,0.0,D,16.0,D,10.0,-,0.0,-,0.0,-,0.0
+Bastard's Stars,Flail,5.5,False,65.0,78.0,0.0,0.0,0.0,E,8.0,D,22.0,C,22.0,-,0.0,-,0.0
+Battle Axe,Axe,4.5,False,123.0,0.0,0.0,0.0,0.0,D,12.0,D,8.0,-,0.0,-,0.0,-,0.0
+Battle Hammer,Warhammer,10.0,False,131.0,0.0,0.0,0.0,0.0,C,26.0,E,8.0,-,0.0,-,0.0,-,0.0
+Beast-repellent Torch,Torch,2.5,False,58.0,0.0,104.0,0.0,0.0,C,12.0,E,8.0,-,0.0,-,0.0,-,0.0
+Beastclaw Greathammer,Warhammer,9.0,False,116.0,0.0,0.0,0.0,75.0,D,20.0,D,10.0,-,0.0,D,18.0,-,0.0
+Beastman's Cleaver,Curved Greatsword,16.5,False,143.0,0.0,0.0,0.0,0.0,-,25.0,-,14.0,-,0.0,-,0.0,-,0.0
+Beastman's Curved Sword,Curved Sword,4.0,False,113.0,0.0,0.0,0.0,0.0,C,13.0,E,11.0,-,0.0,-,0.0,-,0.0
+Black Bow,Bow,4.0,False,70.0,0.0,0.0,0.0,0.0,E,9.0,D,20.0,-,0.0,-,0.0,-,0.0
+Black Knife,Dagger,2.0,False,66.0,0.0,0.0,0.0,65.0,E,8.0,D,12.0,-,0.0,D,18.0,-,0.0
+Blade Of Calling,Dagger,1.5,False,71.0,0.0,0.0,0.0,43.0,D,6.0,D,13.0,-,0.0,C,15.0,-,0.0
+Blasphemous Blade,Greatsword,13.5,False,121.0,0.0,78.0,0.0,0.0,D,22.0,D,15.0,-,0.0,D,21.0,-,0.0
+Bloodhound Claws,Claw,3.0,False,94.0,0.0,0.0,0.0,0.0,D,10.0,D,15.0,-,0.0,-,0.0,-,0.0
+Bloodhound's Fang,Curved Greatsword,11.5,False,141.0,0.0,0.0,0.0,0.0,D,18.0,C,17.0,-,0.0,-,0.0,-,0.0
+Bloodstained Dagger,Dagger,2.0,False,81.0,0.0,0.0,0.0,0.0,C,9.0,E,12.0,-,0.0,-,0.0,-,0.0
+Bloody Helice,Heavy Thrusting Sword,8.0,False,130.0,0.0,0.0,0.0,0.0,E,16.0,D,19.0,-,0.0,-,0.0,D,17.0
+Bolt Of Gransax,Spear,8.5,False,98.0,0.0,0.0,63.0,0.0,D,20.0,D,40.0,-,0.0,-,0.0,-,0.0
+Brick Hammer,Warhammer,12.5,False,122.0,0.0,0.0,0.0,0.0,B,31.0,-,0.0,-,0.0,-,0.0,-,0.0
+Broadsword,Straight Sword,4.0,False,117.0,0.0,0.0,0.0,0.0,D,10.0,E,10.0,-,0.0,-,0.0,-,0.0
+Butchering Knife,Greataxe,8.5,False,134.0,0.0,0.0,0.0,0.0,E,16.0,C,20.0,-,0.0,-,0.0,-,0.0
+Caestus,Fist,1.5,False,90.0,0.0,0.0,0.0,0.0,D,8.0,D,8.0,-,0.0,-,0.0,-,0.0
+Cane Sword,Straight Sword,2.5,False,96.0,0.0,0.0,0.0,0.0,E,8.0,D,11.0,-,0.0,-,0.0,-,0.0
+Carian Glintblade Staff,Glintstone Staff,2.5,False,22.0,0.0,0.0,0.0,0.0,E,6.0,E,12.0,C,22.0,-,0.0,-,0.0
+Carian Glintstone Staff,Glintstone Staff,3.0,False,25.0,0.0,0.0,0.0,0.0,E,6.0,-,8.0,C,24.0,-,0.0,-,0.0
+Carian Knight's Sword,Straight Sword,4.0,False,88.0,88.0,0.0,0.0,0.0,D,10.0,D,10.0,D,18.0,-,0.0,-,0.0
+Carian Regal Scepter,Glintstone Staff,3.0,False,24.0,0.0,0.0,0.0,0.0,E,8.0,E,10.0,B,60.0,-,0.0,-,0.0
+Celebrant's Cleaver,Axe,4.5,False,119.0,0.0,0.0,0.0,0.0,-,12.0,-,8.0,-,0.0,-,0.0,-,0.0
+Celebrant's Rib-rake,Spear,5.0,False,109.0,0.0,0.0,0.0,0.0,-,8.0,-,14.0,-,0.0,-,0.0,-,0.0
+Celebrant's Sickle,Dagger,1.5,False,79.0,0.0,0.0,0.0,0.0,E,6.0,C,11.0,-,0.0,-,0.0,-,0.0
+Celebrant's Skull,Warhammer,8.5,False,138.0,0.0,0.0,0.0,0.0,-,18.0,-,12.0,-,0.0,-,0.0,-,0.0
+Chainlink Flail,Flail,8.0,False,109.0,0.0,0.0,0.0,0.0,C,18.0,E,12.0,-,0.0,-,0.0,-,0.0
+Cinquedea,Dagger,3.5,False,98.0,0.0,0.0,0.0,0.0,D,10.0,E,10.0,-,0.0,-,0.0,-,0.0
+Cipher Pata,Fist,0.0,False,0.0,0.0,0.0,0.0,85.0,-,0.0,-,0.0,-,0.0,C,30.0,-,0.0
+Clawmark Seal,Sacred Seal,1.5,False,31.0,0.0,0.0,0.0,0.0,D,4.0,-,0.0,-,0.0,D,10.0,-,0.0
+Clayman's Harpoon,Spear,5.5,False,99.0,64.0,0.0,0.0,0.0,D,0.0,E,0.0,D,0.0,-,0.0,-,0.0
+Claymore,Greatsword,9.0,False,138.0,0.0,0.0,0.0,0.0,D,16.0,D,13.0,-,0.0,-,0.0,-,0.0
+Cleanrot Knight's Sword,Thrusting Sword,4.0,False,109.0,0.0,0.0,0.0,0.0,D,13.0,D,11.0,-,0.0,-,0.0,-,0.0
+Cleanrot Spear,Spear,5.5,False,102.0,0.0,0.0,0.0,66.0,D,16.0,D,0.0,-,0.0,D,0.0,-,0.0
+Clinging Bone,Fist,2.5,False,80.0,24.0,0.0,0.0,0.0,E,8.0,C,22.0,-,0.0,-,0.0,D,16.0
+Club,Hammer,3.5,False,103.0,0.0,0.0,0.0,0.0,C,10.0,-,0.0,-,0.0,-,0.0,-,0.0
+Coded Sword,Straight Sword,2.5,False,0.0,0.0,0.0,0.0,85.0,-,0.0,-,0.0,-,0.0,B,20.0,-,0.0
+Commander's Standard,Halberd,11.5,False,138.0,0.0,0.0,0.0,0.0,D,24.0,D,14.0,-,0.0,-,0.0,-,0.0
+Composite Bow,Light Bow,3.0,False,65.0,0.0,0.0,0.0,0.0,E,15.0,D,15.0,-,0.0,-,0.0,-,0.0
+Cranial Vessel Candlestand,Warhammer,12.5,False,98.0,0.0,98.0,0.0,0.0,D,26.0,E,8.0,-,0.0,D,22.0,-,0.0
+Crepus's Black-key Crossbow,Crossbow,5.0,False,68.0,0.0,0.0,0.0,0.0,-,14.0,-,16.0,-,0.0,-,0.0,-,0.0
+Crescent Moon Axe,Greataxe,12.5,False,146.0,0.0,0.0,0.0,0.0,D,25.0,D,15.0,-,0.0,-,0.0,-,0.0
+Cross-naginata,Spear,8.0,False,122.0,0.0,0.0,0.0,0.0,D,16.0,C,20.0,-,0.0,-,0.0,-,0.0
+Crystal Knife,Dagger,2.0,False,82.0,53.0,0.0,0.0,0.0,D,8.0,D,12.0,D,9.0,-,0.0,-,0.0
+Crystal Spear,Spear,5.5,False,110.0,33.0,0.0,0.0,0.0,-,10.0,-,16.0,-,16.0,-,0.0,-,0.0
+Crystal Staff,Glintstone Staff,4.5,False,31.0,0.0,0.0,0.0,0.0,D,8.0,-,0.0,B,48.0,-,0.0,-,0.0
+Crystal Sword,Straight Sword,4.5,False,106.0,68.0,0.0,0.0,0.0,D,13.0,E,10.0,D,15.0,-,0.0,-,0.0
+Curved Club,Hammer,5.0,False,114.0,0.0,0.0,0.0,0.0,-,11.0,-,7.0,-,0.0,-,0.0,-,0.0
+Curved Great Club,Warhammer,10.0,False,145.0,0.0,0.0,0.0,0.0,D,24.0,D,10.0,-,0.0,-,0.0,-,0.0
+Dagger,Dagger,1.5,False,74.0,0.0,0.0,0.0,0.0,D,5.0,C,9.0,-,0.0,-,0.0,-,0.0
+Dark Moon Greatsword,Greatsword,10.0,False,82.0,98.0,0.0,0.0,0.0,D,16.0,D,11.0,C,38.0,-,0.0,-,0.0
+Death Ritual Spear,Spear,6.5,False,99.0,64.0,0.0,0.0,0.0,E,11.0,D,20.0,D,18.0,-,0.0,-,0.0
+Death's Poker,Greatsword,8.5,False,123.0,36.0,0.0,0.0,0.0,D,15.0,D,17.0,E,11.0,-,0.0,-,0.0
+Demi-human Queen's Staff,Glintstone Staff,3.0,False,31.0,0.0,0.0,0.0,0.0,D,6.0,-,0.0,C,10.0,-,0.0,-,0.0
+Devourer's Scepter,Warhammer,11.5,False,107.0,0.0,69.0,0.0,0.0,D,24.0,D,20.0,-,0.0,D,25.0,-,0.0
+Digger's Staff,Glintstone Staff,4.5,False,38.0,0.0,0.0,0.0,0.0,D,8.0,-,0.0,C,12.0,-,0.0,-,0.0
+Dismounter,Curved Greatsword,10.0,False,138.0,0.0,0.0,0.0,0.0,D,19.0,D,16.0,-,0.0,-,0.0,-,0.0
+Dragon Communion Seal,Sacred Seal,0.0,False,25.0,0.0,0.0,0.0,0.0,-,0.0,-,0.0,-,0.0,D,10.0,C,10.0
+Dragon Greatclaw,Colossal Weapon,16.0,False,120.0,0.0,0.0,78.0,0.0,D,30.0,D,14.0,-,0.0,-,0.0,-,0.0
+Dragon Halberd,Halberd,10.5,False,135.0,0.0,0.0,0.0,0.0,D,22.0,D,10.0,-,0.0,-,0.0,-,0.0
+Dragon King's Cragblade,Heavy Thrusting Sword,8.0,False,92.0,0.0,0.0,59.0,0.0,E,18.0,D,37.0,-,0.0,-,0.0,-,0.0
+Dragonscale Blade,Katana,5.5,False,110.0,0.0,0.0,0.0,0.0,D,12.0,C,20.0,-,0.0,-,0.0,-,0.0
+Duelist Greataxe,Colossal Weapon,20.0,False,170.0,0.0,0.0,0.0,0.0,E,30.0,D,10.0,-,0.0,-,0.0,-,0.0
+Eclipse Shotel,Curved Sword,3.0,False,77.0,0.0,0.0,0.0,77.0,E,10.0,D,25.0,-,0.0,D,30.0,-,0.0
+Eleonora's Poleblade,Twinblade,6.0,False,72.0,0.0,72.0,0.0,0.0,E,12.0,E,21.0,-,0.0,-,0.0,D,19.0
+Envoy's Greathorn,Colossal Weapon,19.5,False,121.0,0.0,0.0,0.0,78.0,D,28.0,-,0.0,-,0.0,-,0.0,-,0.0
+Envoy's Horn,Hammer,4.0,False,96.0,0.0,0.0,0.0,62.0,D,10.0,-,0.0,-,0.0,-,0.0,-,0.0
+Envoy's Long Horn,Warhammer,9.5,False,120.0,0.0,0.0,0.0,78.0,D,23.0,D,11.0,-,0.0,D,18.0,-,0.0
+Erdsteel Dagger,Dagger,2.0,False,67.0,0.0,0.0,0.0,0.0,D,7.0,D,12.0,-,0.0,D,14.0,-,0.0
+Erdtree Bow,Bow,4.0,False,40.0,0.0,0.0,0.0,50.0,E,8.0,E,12.0,-,0.0,D,14.0,-,0.0
+Erdtree Greatbow,Greatbow,11.0,False,60.0,0.0,0.0,0.0,65.0,E,20.0,E,14.0,-,0.0,D,14.0,-,0.0
+Erdtree Seal,Sacred Seal,0.0,False,25.0,0.0,0.0,0.0,15.0,-,0.0,-,0.0,-,0.0,C,40.0,-,0.0
+Estoc,Thrusting Sword,4.5,False,107.0,0.0,0.0,0.0,0.0,E,11.0,C,13.0,-,0.0,-,0.0,-,0.0
+Executioner's Greataxe,Greataxe,15.0,False,150.0,0.0,0.0,0.0,0.0,C,34.0,E,8.0,-,0.0,-,0.0,-,0.0
+Falchion,Curved Sword,3.5,False,109.0,0.0,0.0,0.0,0.0,D,9.0,D,13.0,-,0.0,-,0.0,-,0.0
+Fallingstar Beast Jaw,Colossal Weapon,21.5,False,131.0,85.0,0.0,0.0,0.0,D,34.0,D,12.0,E,20.0,-,0.0,-,0.0
+Family Heads,Flail,5.5,False,87.0,56.0,0.0,0.0,0.0,E,8.0,C,18.0,E,16.0,-,0.0,-,0.0
+Finger Seal,Sacred Seal,1.5,False,25.0,0.0,0.0,0.0,0.0,E,4.0,-,0.0,-,0.0,C,10.0,-,0.0
+Flail,Flail,5.0,False,109.0,0.0,0.0,0.0,0.0,D,10.0,D,18.0,-,0.0,-,0.0,-,0.0
+Flamberge,Greatsword,10.0,False,129.0,0.0,0.0,0.0,0.0,D,15.0,C,14.0,-,0.0,-,0.0,-,0.0
+Flowing Curved Sword,Curved Sword,3.5,False,109.0,0.0,0.0,0.0,0.0,D,9.0,D,17.0,-,0.0,-,0.0,-,0.0
+Forked Greatsword,Greatsword,9.0,False,124.0,0.0,0.0,0.0,0.0,D,14.0,D,16.0,-,0.0,-,0.0,-,0.0
+Forked Hatchet,Axe,2.5,False,101.0,0.0,0.0,0.0,0.0,D,9.0,D,14.0,-,0.0,-,0.0,-,0.0
+Frenzied Flame Seal,Sacred Seal,0.0,False,25.0,0.0,0.0,0.0,0.0,E,0.0,E,0.0,E,0.0,D,10.0,-,10.0
+Frozen Needle,Thrusting Sword,2.5,False,99.0,0.0,0.0,0.0,0.0,E,11.0,D,18.0,-,0.0,-,0.0,-,0.0
+Full Moon Crossbow,Crossbow,4.0,False,50.0,50.0,0.0,0.0,0.0,-,10.0,-,10.0,-,14.0,-,0.0,-,0.0
+Gargoyle's Black Axe,Axe,8.5,False,100.0,0.0,0.0,0.0,120.0,D,24.0,E,8.0,-,0.0,D,22.0,-,0.0
+Gargoyle's Black Blades,Twinblade,8.5,False,81.0,0.0,0.0,0.0,97.0,C,18.0,E,15.0,-,0.0,D,22.0,-,0.0
+Gargoyle's Black Halberd,Halberd,12.0,False,103.0,0.0,0.0,0.0,123.0,D,26.0,E,10.0,-,0.0,D,22.0,-,0.0
+Gargoyle's Blackblade,Greatsword,11.5,False,102.0,0.0,0.0,0.0,122.0,D,18.0,E,10.0,-,0.0,D,22.0,-,0.0
+Gargoyle's Great Axe,Greataxe,0.0,False,123.0,0.0,0.0,0.0,0.0,C,24.0,E,8.0,-,0.0,-,0.0,-,0.0
+Gargoyle's Greatsword,Greatsword,11.5,False,133.0,0.0,0.0,0.0,0.0,C,18.0,E,10.0,-,0.0,-,0.0,-,0.0
+Gargoyle's Halberd,Halberd,12.0,False,131.0,0.0,0.0,0.0,0.0,C,26.0,E,10.0,-,0.0,-,0.0,-,0.0
+Gargoyle's Twinblade,Twinblade,8.5,False,123.0,0.0,0.0,0.0,0.0,C,18.0,E,15.0,-,0.0,-,0.0,-,0.0
+Gelmir Glintstone Staff,Glintstone Staff,2.5,False,29.0,0.0,0.0,0.0,0.0,E,6.0,-,0.0,D,14.0,D,14.0,-,0.0
+Ghiza's Wheel,Colossal Weapon,19.0,False,156.0,0.0,0.0,0.0,0.0,D,28.0,D,18.0,-,0.0,-,0.0,-,0.0
+Ghostflame Torch,Torch,2.5,False,50.0,90.0,0.0,0.0,0.0,E,10.0,E,10.0,D,14.0,-,0.0,-,0.0
+Giant's Red Braid,Whip,2.5,False,82.0,0.0,53.0,0.0,0.0,D,18.0,D,12.0,-,0.0,D,21.0,-,0.0
+Giant's Seal,Sacred Seal,1.5,False,25.0,0.0,0.0,0.0,0.0,E,4.0,-,0.0,-,0.0,C,14.0,-,0.0
+Giant-crusher,Colossal Weapon,26.5,False,155.0,0.0,0.0,0.0,0.0,C,60.0,-,0.0,-,0.0,-,0.0,-,0.0
+Glaive,Halberd,10.0,False,132.0,0.0,0.0,0.0,0.0,D,18.0,D,15.0,-,0.0,-,0.0,-,0.0
+Glintstone Kris,Dagger,1.5,False,57.0,68.0,0.0,0.0,0.0,E,5.0,D,12.0,D,16.0,-,0.0,-,0.0
+Glintstone Staff,Glintstone Staff,3.0,False,25.0,0.0,0.0,0.0,0.0,E,6.0,-,0.0,C,10.0,-,0.0,-,0.0
+Godskin Peeler,Twinblade,8.0,False,121.0,0.0,0.0,0.0,0.0,E,17.0,C,22.0,-,0.0,-,0.0,-,0.0
+Godskin Stitcher,Heavy Thrusting Sword,7.0,False,127.0,0.0,0.0,0.0,0.0,D,14.0,D,17.0,-,0.0,-,0.0,-,0.0
+Godslayer's Greatsword,Colossal Sword,17.5,False,119.0,0.0,77.0,0.0,0.0,D,20.0,D,22.0,-,0.0,D,20.0,-,0.0
+Godslayer's Seal,Sacred Seal,1.5,False,25.0,0.0,0.0,0.0,0.0,E,4.0,-,0.0,-,0.0,C,27.0,-,0.0
+Golden Epitaph,Straight Sword,3.5,False,85.0,0.0,0.0,0.0,85.0,D,12.0,D,10.0,-,0.0,D,14.0,-,0.0
+Golden Halberd,Halberd,13.5,False,134.0,0.0,0.0,0.0,87.0,D,30.0,E,14.0,-,0.0,D,12.0,-,0.0
+Golden Order Greatsword,Greatsword,10.0,False,86.0,0.0,0.0,0.0,103.0,E,16.0,D,21.0,-,0.0,C,18.0,-,0.0
+Golden Order Seal,Sacred Seal,0.0,False,24.0,0.0,0.0,0.0,0.0,-,0.0,-,0.0,D,17.0,D,17.0,-,0.0
+Golem Greatbow,Greatbow,14.5,False,130.0,0.0,0.0,0.0,0.0,D,24.0,E,18.0,-,0.0,-,0.0,-,0.0
+Golem's Halberd,Colossal Weapon,21.5,False,158.0,0.0,0.0,0.0,0.0,D,36.0,D,14.0,-,0.0,-,0.0,-,0.0
+Grafted Blade Greatsword,Colossal Sword,21.0,False,157.0,0.0,0.0,0.0,0.0,C,40.0,E,14.0,-,0.0,-,0.0,-,0.0
+Grafted Dragon,Fist,2.5,False,89.0,0.0,57.0,0.0,0.0,D,20.0,D,14.0,-,0.0,D,16.0,-,0.0
+Grave Scythe,Reaper,9.5,False,144.0,0.0,0.0,0.0,0.0,D,17.0,-,0.0,-,0.0,-,0.0,-,0.0
+Great Club,Colossal Weapon,17.0,False,154.0,0.0,0.0,0.0,0.0,C,35.0,-,0.0,-,0.0,-,0.0,-,0.0
+Great Knife,Dagger,1.5,False,75.0,0.0,0.0,0.0,0.0,E,6.0,C,12.0,-,0.0,-,0.0,-,0.0
+Great Mace,Warhammer,11.5,False,134.0,0.0,0.0,0.0,0.0,C,28.0,-,0.0,-,0.0,-,0.0,-,0.0
+Great Omenkiller Cleaver,Greataxe,11.0,False,142.0,0.0,0.0,0.0,0.0,D,23.0,D,12.0,-,0.0,-,0.0,-,0.0
+Great Stars,Warhammer,10.0,False,135.0,0.0,0.0,0.0,0.0,D,22.0,D,12.0,-,0.0,-,0.0,-,0.0
+Great Épée,Heavy Thrusting Sword,6.5,False,124.0,0.0,0.0,0.0,0.0,D,15.0,D,16.0,-,0.0,-,0.0,-,0.0
+Greataxe,Greataxe,13.0,False,151.0,0.0,0.0,0.0,0.0,D,30.0,D,8.0,-,0.0,-,0.0,-,0.0
+Greatbow,Greatbow,10.0,False,125.0,0.0,0.0,0.0,0.0,D,20.0,D,20.0,-,0.0,-,0.0,-,0.0
+Greathorn Hammer,Warhammer,10.0,False,134.0,0.0,0.0,0.0,0.0,D,22.0,D,10.0,-,0.0,-,0.0,-,0.0
+Greatsword,Colossal Sword,23.0,False,164.0,0.0,0.0,0.0,0.0,C,31.0,E,12.0,-,0.0,-,0.0,-,0.0
+Grossmesser,Curved Sword,4.5,False,115.0,0.0,0.0,0.0,0.0,D,14.0,D,12.0,-,0.0,-,0.0,-,0.0
+Guardian's Swordspear,Halberd,9.0,False,139.0,0.0,0.0,0.0,0.0,E,17.0,C,16.0,-,0.0,-,0.0,-,0.0
+Halberd,Halberd,8.0,False,125.0,0.0,0.0,0.0,0.0,D,14.0,D,12.0,-,0.0,-,0.0,-,0.0
+Halo Scythe,Reaper,8.5,False,118.0,0.0,0.0,0.0,76.0,D,13.0,D,16.0,-,0.0,E,15.0,-,0.0
+Hammer,Hammer,6.5,False,124.0,0.0,0.0,0.0,0.0,D,14.0,D,7.0,-,0.0,-,0.0,-,0.0
+Hand Axe,Axe,3.5,False,113.0,0.0,0.0,0.0,0.0,D,9.0,D,8.0,-,0.0,-,0.0,-,0.0
+Hand Ballista,Ballista,10.0,False,135.0,0.0,0.0,0.0,0.0,-,30.0,-,14.0,-,0.0,-,0.0,-,0.0
+Hand Of Malenia,Katana,7.0,False,117.0,0.0,0.0,0.0,0.0,E,16.0,B,48.0,-,0.0,-,0.0,-,0.0
+Harp Bow,Light Bow,2.0,False,62.0,0.0,0.0,0.0,0.0,E,9.0,E,9.0,-,0.0,-,0.0,-,0.0
+Heavy Crossbow,Crossbow,5.5,False,64.0,0.0,0.0,0.0,0.0,-,14.0,-,10.0,-,0.0,-,0.0,-,0.0
+Helphen's Steeple,Greatsword,11.5,False,101.0,101.0,0.0,0.0,0.0,D,19.0,E,10.0,D,22.0,-,0.0,-,0.0
+Highland Axe,Axe,4.5,False,123.0,0.0,0.0,0.0,0.0,D,12.0,D,9.0,-,0.0,-,0.0,-,0.0
+Hookclaws,Claw,2.0,False,89.0,0.0,0.0,0.0,0.0,E,8.0,C,14.0,-,0.0,-,0.0,-,0.0
+Horn Bow,Bow,4.5,False,65.0,30.0,0.0,0.0,0.0,E,10.0,D,14.0,-,12.0,-,0.0,-,0.0
+Hoslow's Petal Whip,Whip,3.5,False,110.0,0.0,0.0,0.0,0.0,D,10.0,D,20.0,-,0.0,-,0.0,-,0.0
+Icerind Hatchet,Axe,3.0,False,111.0,0.0,0.0,0.0,0.0,E,11.0,D,16.0,-,0.0,-,0.0,-,0.0
+Inquisitor's Girandole,Spear,7.5,False,102.0,0.0,66.0,0.0,0.0,D,18.0,D,15.0,-,0.0,D,16.0,-,0.0
+Iron Ball,Fist,2.5,False,101.0,0.0,0.0,0.0,0.0,-,11.0,-,8.0,-,0.0,-,0.0,-,0.0
+Iron Cleaver,Axe,6.0,False,120.0,0.0,0.0,0.0,0.0,C,15.0,E,7.0,-,0.0,-,0.0,-,0.0
+Iron Greatsword,Greatsword,12.0,False,149.0,0.0,0.0,0.0,0.0,-,18.0,-,10.0,-,0.0,-,0.0,-,0.0
+Iron Spear,Spear,4.5,False,114.0,0.0,0.0,0.0,0.0,D,13.0,D,11.0,-,0.0,-,0.0,-,0.0
+Ivory Sickle,Dagger,2.0,False,60.0,60.0,0.0,0.0,0.0,E,6.0,D,11.0,D,13.0,-,0.0,-,0.0
+Jar Cannon,Ballista,15.0,False,192.0,0.0,0.0,0.0,0.0,-,34.0,-,12.0,-,0.0,-,0.0,-,0.0
+Jawbone Axe,Axe,5.5,False,124.0,0.0,0.0,0.0,0.0,D,14.0,E,8.0,-,0.0,-,0.0,-,0.0
+Katar,Fist,2.5,False,97.0,0.0,0.0,0.0,0.0,D,8.0,D,10.0,-,0.0,-,0.0,-,0.0
+Knight's Greatsword,Greatsword,10.0,False,141.0,0.0,0.0,0.0,0.0,D,16.0,D,12.0,-,0.0,-,0.0,-,0.0
+Lance,Great Spear,9.0,False,123.0,0.0,0.0,0.0,0.0,D,20.0,D,14.0,-,0.0,-,0.0,-,0.0
+Large Club,Warhammer,8.5,False,131.0,0.0,0.0,0.0,0.0,C,22.0,-,0.0,-,0.0,-,0.0,-,0.0
+Lazuli Glintstone Sword,Straight Sword,3.5,False,79.0,94.0,0.0,0.0,0.0,D,8.0,-,0.0,-,0.0,-,0.0,-,0.0
+Light Crossbow,Crossbow,4.0,False,58.0,0.0,0.0,0.0,0.0,-,12.0,-,8.0,-,0.0,-,0.0,-,0.0
+Lion Greatbow,Greatbow,9.5,False,120.0,0.0,0.0,0.0,0.0,D,22.0,D,18.0,-,0.0,-,0.0,-,0.0
+Longbow,Bow,4.0,False,80.0,0.0,0.0,0.0,0.0,E,9.0,D,14.0,-,0.0,-,0.0,-,0.0
+Longhaft Axe,Greataxe,12.5,False,146.0,0.0,0.0,0.0,0.0,-,24.0,-,8.0,-,0.0,-,0.0,-,0.0
+Longsword,Straight Sword,3.5,False,110.0,0.0,0.0,0.0,0.0,D,10.0,D,10.0,-,0.0,-,0.0,-,0.0
+Lordsworn's Greatsword,Greatsword,9.0,False,136.0,0.0,0.0,0.0,0.0,D,16.0,D,10.0,-,0.0,-,0.0,-,0.0
+Lordsworn's Straight Sword,Straight Sword,3.5,False,115.0,0.0,0.0,0.0,0.0,D,10.0,D,10.0,-,0.0,-,0.0,-,0.0
+Loretta's War Sickle,Halberd,10.0,False,110.0,71.0,0.0,0.0,0.0,D,20.0,D,15.0,D,20.0,-,0.0,-,0.0
+Lucerne,Halberd,7.0,False,121.0,0.0,0.0,0.0,0.0,D,15.0,C,12.0,-,0.0,-,0.0,-,0.0
+Lusat's Glintstone Staff,Glintstone Staff,4.0,False,24.0,0.0,0.0,0.0,0.0,D,10.0,-,0.0,B,52.0,-,0.0,-,0.0
+Mace,Hammer,4.5,False,115.0,0.0,0.0,0.0,0.0,D,12.0,D,7.0,-,0.0,-,0.0,-,0.0
+Magma Blade,Curved Sword,4.0,False,96.0,0.0,62.0,0.0,0.0,D,9.0,D,15.0,-,0.0,D,16.0,-,0.0
+Magma Whip Candlestick,Whip,2.5,False,72.0,0.0,72.0,0.0,0.0,E,8.0,D,16.0,-,0.0,D,18.0,-,0.0
+Magma Wyrm's Scalesword,Curved Greatsword,15.0,False,114.0,0.0,74.0,0.0,0.0,C,24.0,D,15.0,-,0.0,D,18.0,-,0.0
+Maliketh's Black Blade,Colossal Sword,22.0,False,127.0,0.0,0.0,0.0,82.0,D,34.0,E,12.0,-,0.0,D,20.0,-,0.0
+Mantis Blade,Curved Sword,4.0,False,112.0,0.0,0.0,0.0,0.0,D,10.0,D,12.0,-,0.0,-,0.0,-,0.0
+Marais Executioner's Sword,Greatsword,11.5,False,94.0,61.0,0.0,0.0,0.0,C,24.0,E,14.0,-,0.0,-,0.0,D,23.0
+Marika's Hammer,Hammer,6.0,False,101.0,0.0,0.0,0.0,65.0,D,20.0,-,0.0,-,0.0,-,0.0,-,0.0
+Meteoric Ore Blade,Katana,7.5,False,112.0,72.0,0.0,0.0,0.0,D,15.0,E,14.0,D,18.0,-,0.0,-,0.0
+Meteorite Staff,Glintstone Staff,4.5,False,39.0,0.0,0.0,0.0,0.0,D,6.0,-,0.0,S,18.0,-,0.0,-,0.0
+Miquellan Knight's Sword,Straight Sword,3.5,False,105.0,0.0,0.0,0.0,68.0,D,11.0,D,11.0,-,0.0,E,16.0,-,0.0
+Misbegotten Shortbow,Light Bow,3.0,False,68.0,0.0,0.0,0.0,0.0,D,16.0,E,8.0,-,0.0,-,0.0,-,0.0
+Miséricorde,Dagger,2.0,False,92.0,0.0,0.0,0.0,0.0,E,7.0,D,12.0,-,0.0,-,0.0,-,0.0
+Mohgwyn's Sacred Spear,Great Spear,10.0,False,96.0,0.0,62.0,0.0,0.0,D,24.0,E,14.0,-,0.0,-,0.0,D,27.0
+Monk's Flameblade,Curved Greatsword,9.0,False,134.0,0.0,0.0,0.0,0.0,-,18.0,-,18.0,-,0.0,-,0.0,-,0.0
+Monk's Flamemace,Hammer,6.0,False,126.0,0.0,0.0,0.0,0.0,E,13.0,D,13.0,-,0.0,-,0.0,-,0.0
+Moonveil,Katana,6.5,False,73.0,87.0,0.0,0.0,0.0,E,12.0,D,18.0,C,23.0,-,0.0,-,0.0
+Morgott's Cursed Sword,Curved Greatsword,7.5,False,120.0,0.0,0.0,0.0,0.0,E,14.0,C,35.0,-,0.0,-,0.0,D,17.0
+Morning Star,Hammer,5.0,False,118.0,0.0,0.0,0.0,0.0,D,12.0,D,8.0,-,0.0,-,0.0,-,0.0
+Nagakiba,Katana,7.0,False,115.0,0.0,0.0,0.0,0.0,D,18.0,C,22.0,-,0.0,-,0.0,-,0.0
+Nightrider Flail,Flail,6.0,False,112.0,0.0,0.0,0.0,0.0,E,10.0,C,24.0,-,0.0,-,0.0,-,0.0
+Nightrider Glaive,Halberd,12.0,False,129.0,0.0,0.0,0.0,0.0,C,26.0,E,10.0,-,0.0,-,0.0,-,0.0
+Noble's Estoc,Thrusting Sword,3.5,False,104.0,0.0,0.0,0.0,0.0,D,9.0,D,10.0,-,0.0,-,0.0,-,0.0
+Noble's Slender Sword,Straight Sword,3.5,False,101.0,0.0,0.0,0.0,0.0,E,8.0,-,0.0,-,0.0,-,0.0,-,0.0
+Nox Flowing Hammer,Hammer,6.5,False,122.0,0.0,0.0,0.0,0.0,C,17.0,E,7.0,-,0.0,-,0.0,-,0.0
+Nox Flowing Sword,Curved Sword,3.5,False,112.0,0.0,0.0,0.0,0.0,E,8.0,D,15.0,-,0.0,-,0.0,-,0.0
+Omen Cleaver,Curved Greatsword,11.5,False,142.0,0.0,0.0,0.0,0.0,D,19.0,D,16.0,-,0.0,-,0.0,-,0.0
+Onyx Lord's Greatsword,Curved Greatsword,11.5,False,118.0,76.0,0.0,0.0,0.0,D,20.0,E,16.0,D,16.0,-,0.0,-,0.0
+Ordovis's Greatsword,Greatsword,12.0,False,107.0,0.0,0.0,0.0,69.0,C,25.0,E,13.0,-,0.0,D,15.0,-,0.0
+Ornamental Straight Sword,Straight Sword,3.0,False,101.0,0.0,0.0,0.0,0.0,E,10.0,D,14.0,-,0.0,-,0.0,-,0.0
+Parrying Dagger,Dagger,1.5,False,75.0,0.0,0.0,0.0,0.0,E,5.0,C,14.0,-,0.0,-,0.0,-,0.0
+Partisan,Spear,6.5,False,123.0,0.0,0.0,0.0,0.0,D,15.0,D,12.0,-,0.0,-,0.0,-,0.0
+Pest's Glaive,Halberd,7.0,False,120.0,0.0,0.0,0.0,0.0,D,13.0,D,13.0,-,0.0,-,0.0,-,0.0
+Pickaxe,Warhammer,10.0,False,144.0,0.0,0.0,0.0,0.0,D,22.0,D,10.0,-,0.0,-,0.0,-,0.0
+Pike,Spear,7.5,False,115.0,0.0,0.0,0.0,0.0,D,20.0,D,14.0,-,0.0,-,0.0,-,0.0
+Prelate's Inferno Crozier,Colossal Weapon,23.5,False,156.0,0.0,0.0,0.0,0.0,C,45.0,E,8.0,-,0.0,-,0.0,-,0.0
+Prince Of Death's Star,Glintstone Staff,3.0,False,25.0,0.0,0.0,0.0,0.0,-,6.0,-,0.0,-,18.0,-,18.0,-,0.0
+Pulley Bow,Bow,5.0,False,77.0,0.0,0.0,0.0,0.0,D,11.0,D,11.0,-,0.0,-,0.0,-,0.0
+Pulley Crossbow,Crossbow,4.0,False,65.0,0.0,0.0,0.0,0.0,-,16.0,-,16.0,-,0.0,-,0.0,-,0.0
+Rapier,Thrusting Sword,2.5,False,96.0,0.0,0.0,0.0,0.0,E,7.0,C,12.0,-,0.0,-,0.0,-,0.0
+Raptor Talons,Claw,1.5,False,83.0,0.0,0.0,0.0,0.0,E,6.0,C,14.0,-,0.0,-,0.0,-,0.0
+Red Branch Shortbow,Light Bow,2.5,False,65.0,0.0,0.0,0.0,0.0,E,8.0,D,16.0,-,0.0,-,0.0,-,0.0
+Reduvia,Dagger,2.5,False,79.0,0.0,0.0,0.0,0.0,E,5.0,D,13.0,-,0.0,-,0.0,D,13.0
+Regalia Of Eochaid,Straight Sword,5.5,False,89.0,57.0,0.0,0.0,0.0,E,12.0,-,0.0,-,0.0,-,0.0,-,0.0
+Ringed Finger,Hammer,4.5,False,121.0,0.0,0.0,0.0,0.0,D,17.0,D,7.0,-,0.0,-,0.0,-,0.0
+Ripple Blade,Axe,4.5,False,70.0,0.0,0.0,0.0,0.0,-,11.0,-,11.0,-,0.0,-,0.0,A,20.0
+Ripple Crescent Halberd,Halberd,8.5,False,86.0,0.0,0.0,0.0,0.0,-,12.0,-,0.0,-,0.0,-,0.0,B,0.0
+Rivers Of Blood,Katana,6.5,False,89.0,0.0,89.0,0.0,0.0,E,12.0,D,18.0,-,0.0,-,0.0,D,20.0
+Rogier's Rapier,Thrusting Sword,3.5,False,93.0,0.0,0.0,0.0,0.0,E,8.0,C,17.0,-,0.0,-,0.0,-,0.0
+Rosus' Axe,Axe,5.5,False,106.0,68.0,0.0,0.0,0.0,D,18.0,E,10.0,D,18.0,-,0.0,-,0.0
+Rotten Battle Hammer,Warhammer,10.0,False,126.0,0.0,0.0,0.0,0.0,C,26.0,E,8.0,-,0.0,-,0.0,-,0.0
+Rotten Crystal Spear,Spear,5.5,False,104.0,31.0,0.0,0.0,0.0,-,10.0,-,16.0,-,16.0,-,0.0,-,0.0
+Rotten Crystal Staff,Glintstone Staff,4.5,False,42.0,0.0,0.0,0.0,0.0,D,8.0,-,0.0,B,48.0,-,0.0,-,0.0
+Rotten Crystal Sword,Straight Sword,4.5,False,102.0,66.0,0.0,0.0,0.0,D,13.0,E,10.0,D,15.0,-,0.0,-,0.0
+Rotten Greataxe,Colossal Weapon,20.0,False,162.0,0.0,0.0,0.0,0.0,E,30.0,D,10.0,-,0.0,-,0.0,-,0.0
+Rotten Staff,Colossal Weapon,18.0,False,165.0,0.0,0.0,0.0,0.0,C,34.0,E,8.0,-,0.0,-,0.0,-,0.0
+Royal Greatsword,Colossal Sword,20.0,False,0.0,134.0,0.0,0.0,0.0,D,26.0,E,18.0,D,22.0,-,0.0,-,0.0
+Ruins Greatsword,Colossal Sword,23.0,False,124.0,37.0,0.0,0.0,0.0,B,50.0,-,0.0,D,16.0,-,0.0,-,0.0
+Rusted Anchor,Greataxe,12.5,False,147.0,0.0,0.0,0.0,0.0,C,26.0,E,9.0,-,0.0,-,0.0,-,0.0
+Sacred Relic Sword,Greatsword,11.0,False,118.0,0.0,0.0,0.0,76.0,E,14.0,D,24.0,-,0.0,D,22.0,-,0.0
+Sacrificial Axe,Axe,5.5,False,128.0,0.0,0.0,0.0,0.0,D,16.0,D,10.0,-,0.0,-,0.0,-,0.0
+Scavenger's Curved Sword,Curved Sword,3.5,False,105.0,0.0,0.0,0.0,0.0,D,9.0,D,14.0,-,0.0,-,0.0,-,0.0
+Scepter Of The All-knowing,Hammer,4.5,False,99.0,64.0,0.0,0.0,0.0,E,12.0,D,18.0,D,21.0,-,0.0,-,0.0
+Scimitar,Curved Sword,3.0,False,106.0,0.0,0.0,0.0,0.0,D,7.0,D,13.0,-,0.0,-,0.0,-,0.0
+Scorpion's Stinger,Dagger,2.5,False,79.0,0.0,0.0,0.0,0.0,D,6.0,C,12.0,-,0.0,-,0.0,-,0.0
+Scythe,Reaper,7.5,False,125.0,0.0,0.0,0.0,0.0,E,14.0,C,14.0,-,0.0,-,0.0,-,0.0
+Sentry's Torch,Torch,5.0,False,56.0,0.0,0.0,0.0,100.0,D,15.0,E,8.0,-,0.0,D,15.0,-,0.0
+Serpent Bow,Bow,3.5,False,75.0,0.0,0.0,0.0,0.0,E,8.0,D,15.0,-,0.0,-,0.0,D,11.0
+Serpent-god's Curved Sword,Curved Sword,4.0,False,113.0,0.0,0.0,0.0,0.0,D,13.0,E,9.0,-,0.0,-,0.0,-,0.0
+Serpent-hunter,Great Spear,12.0,False,111.0,0.0,0.0,0.0,0.0,B,0.0,E,0.0,-,0.0,-,0.0,-,0.0
+Shamshir,Curved Sword,3.5,False,108.0,0.0,0.0,0.0,0.0,D,7.0,D,13.0,-,0.0,-,0.0,-,0.0
+Short Spear,Spear,4.0,False,112.0,0.0,0.0,0.0,0.0,D,10.0,D,10.0,-,0.0,-,0.0,-,0.0
+Short Sword,Straight Sword,3.0,False,102.0,0.0,0.0,0.0,0.0,D,8.0,D,10.0,-,0.0,-,0.0,-,0.0
+Shortbow,Light Bow,2.5,False,65.0,0.0,0.0,0.0,0.0,E,8.0,E,10.0,-,0.0,-,0.0,-,0.0
+Shotel,Curved Sword,2.0,False,96.0,0.0,0.0,0.0,0.0,E,9.0,D,19.0,-,0.0,-,0.0,-,0.0
+Siluria's Tree,Great Spear,10.0,False,90.0,0.0,0.0,0.0,90.0,D,27.0,D,13.0,-,0.0,D,0.0,-,0.0
+Soldier's Crossbow,Crossbow,3.5,False,54.0,0.0,0.0,0.0,0.0,-,10.0,-,8.0,-,0.0,-,0.0,-,0.0
+Spear,Spear,4.5,False,114.0,0.0,0.0,0.0,0.0,E,12.0,D,15.0,-,0.0,-,0.0,-,0.0
+Spiked Caestus,Fist,2.0,False,91.0,0.0,0.0,0.0,0.0,D,8.0,D,10.0,-,0.0,-,0.0,-,0.0
+Spiked Club,Hammer,5.0,False,114.0,0.0,0.0,0.0,0.0,D,12.0,D,7.0,-,0.0,-,0.0,-,0.0
+Spiked Spear,Spear,6.0,False,120.0,0.0,0.0,0.0,0.0,D,14.0,-,0.0,-,0.0,-,0.0,-,0.0
+St. Trina's Torch,Torch,3.0,False,51.0,0.0,91.0,0.0,0.0,E,10.0,D,10.0,-,0.0,D,14.0,-,0.0
+Staff Of Loss,Glintstone Staff,2.5,False,22.0,0.0,0.0,0.0,0.0,E,6.0,E,12.0,C,14.0,-,0.0,-,0.0
+Staff Of The Avatar,Colossal Weapon,20.0,False,113.0,0.0,0.0,0.0,73.0,C,34.0,-,0.0,-,0.0,-,0.0,-,0.0
+Staff Of The Guilty,Glintstone Staff,4.5,False,38.0,0.0,0.0,0.0,0.0,D,8.0,-,0.0,-,0.0,C,12.0,-,0.0
+Star Fist,Fist,3.0,False,105.0,0.0,0.0,0.0,0.0,D,12.0,E,8.0,-,0.0,-,0.0,-,0.0
+Starscourge Greatsword,Colossal Sword,20.0,False,129.0,83.0,0.0,0.0,0.0,D,38.0,D,12.0,E,15.0,-,0.0,-,0.0
+Steel-wire Torch,Torch,3.0,False,61.0,0.0,109.0,0.0,0.0,D,10.0,C,8.0,-,0.0,-,0.0,-,0.0
+Stone Club,Hammer,7.0,False,122.0,0.0,0.0,0.0,0.0,C,16.0,E,8.0,-,0.0,-,0.0,-,0.0
+Stormhawk Axe,Axe,5.5,False,130.0,0.0,0.0,0.0,0.0,D,19.0,D,15.0,-,0.0,-,0.0,-,0.0
+Sword Of Milos,Greatsword,10.0,False,141.0,0.0,0.0,0.0,0.0,D,15.0,D,19.0,-,0.0,-,0.0,-,0.0
+Sword Of Night And Flame,Straight Sword,4.0,False,87.0,56.0,56.0,0.0,0.0,E,12.0,E,12.0,-,0.0,D,24.0,-,0.0
+Sword Of St Trina,Straight Sword,3.0,False,107.0,32.0,0.0,0.0,0.0,D,10.0,D,12.0,-,0.0,-,0.0,-,0.0
+Thorned Whip,Whip,2.5,False,102.0,0.0,0.0,0.0,0.0,E,8.0,C,16.0,-,0.0,-,0.0,-,0.0
+Torch,Torch,1.5,False,54.0,0.0,97.0,0.0,0.0,D,5.0,D,5.0,-,0.0,-,0.0,-,0.0
+Torchpole,Spear,6.0,False,104.0,0.0,31.0,0.0,0.0,D,14.0,D,15.0,-,0.0,E,0.0,-,0.0
+Treespear,Great Spear,9.5,False,122.0,0.0,0.0,0.0,79.0,D,15.0,D,22.0,-,0.0,D,0.0,-,0.0
+Troll Knight's Sword,Colossal Sword,18.0,False,124.0,80.0,0.0,0.0,0.0,D,20.0,D,14.0,D,18.0,-,0.0,-,0.0
+Troll's Golden Sword,Colossal Sword,19.0,False,155.0,0.0,0.0,0.0,0.0,D,29.0,D,10.0,-,0.0,-,0.0,-,0.0
+Troll's Hammer,Colossal Weapon,16.0,False,153.0,0.0,45.0,0.0,0.0,D,28.0,E,8.0,-,0.0,D,10.0,-,0.0
+Twinblade,Twinblade,7.0,False,119.0,0.0,0.0,0.0,0.0,D,10.0,D,18.0,-,0.0,-,0.0,-,0.0
+Twinned Knight Swords,Twinblade,8.0,False,122.0,0.0,0.0,0.0,0.0,D,16.0,E,18.0,-,0.0,-,0.0,-,0.0
+Uchigatana,Katana,5.5,False,115.0,0.0,0.0,0.0,0.0,D,11.0,D,15.0,-,0.0,-,0.0,-,0.0
+Urumi,Whip,3.0,False,101.0,0.0,0.0,0.0,0.0,E,10.0,C,19.0,-,0.0,-,0.0,-,0.0
+Varré's Bouquet,Hammer,2.0,False,46.0,0.0,0.0,0.0,0.0,E,8.0,D,16.0,-,0.0,-,0.0,C,24.0
+Venomous Fang,Claw,2.5,False,92.0,0.0,0.0,0.0,0.0,D,9.0,D,9.0,-,0.0,-,0.0,-,0.0
+Veteran's Prosthesis,Fist,4.0,False,83.0,0.0,0.0,53.0,0.0,D,15.0,D,12.0,-,0.0,-,0.0,-,0.0
+Vulgar Militia Saw,Halberd,8.0,False,126.0,0.0,0.0,0.0,0.0,D,15.0,-,0.0,-,0.0,-,0.0,-,0.0
+Vulgar Militia Shotel,Curved Sword,8.0,False,121.0,0.0,0.0,0.0,0.0,E,14.0,C,16.0,-,0.0,-,0.0,-,0.0
+Vyke's War Spear,Great Spear,8.0,False,103.0,0.0,66.0,0.0,0.0,E,16.0,C,20.0,-,0.0,D,18.0,-,0.0
+Wakizashi,Dagger,3.0,False,94.0,0.0,0.0,0.0,0.0,D,9.0,D,13.0,-,0.0,-,0.0,-,0.0
+Warhawk's Talon,Straight Sword,3.0,False,101.0,0.0,0.0,0.0,0.0,D,10.0,C,16.0,-,0.0,-,0.0,-,0.0
+Warped Axe,Axe,7.5,False,118.0,0.0,0.0,0.0,0.0,C,24.0,-,8.0,-,0.0,-,0.0,-,0.0
+Warpick,Hammer,2.5,False,108.0,0.0,0.0,0.0,0.0,D,11.0,D,9.0,-,0.0,-,0.0,-,0.0
+Watchdog's Greatsword,Colossal Sword,22.0,False,142.0,0.0,0.0,0.0,0.0,C,30.0,E,10.0,-,0.0,-,0.0,-,0.0
+Watchdog's Staff,Colossal Weapon,19.0,False,165.0,0.0,0.0,0.0,0.0,D,34.0,D,10.0,-,0.0,-,0.0,-,0.0
+Weathered Straight Sword,Straight Sword,3.0,False,103.0,0.0,0.0,0.0,0.0,D,7.0,D,10.0,-,0.0,-,0.0,-,0.0
+Whip,Whip,2.0,False,100.0,0.0,0.0,0.0,0.0,D,8.0,D,14.0,-,0.0,-,0.0,-,0.0
+Wing Of Astel,Curved Sword,2.5,False,65.0,78.0,0.0,0.0,0.0,E,7.0,D,17.0,D,20.0,-,0.0,-,0.0
+Winged Greathorn,Greataxe,11.0,False,130.0,0.0,0.0,0.0,0.0,D,30.0,D,20.0,-,0.0,-,0.0,-,0.0
+Winged Scythe,Reaper,7.5,False,87.0,0.0,0.0,0.0,104.0,E,16.0,D,16.0,-,0.0,D,24.0,-,0.0
+Winged Spear,Spear,4.5,False,78.0,0.0,0.0,0.0,0.0,D,10.0,C,10.0,-,0.0,-,0.0,-,0.0
+Zamor Curved Sword,Curved Greatsword,9.0,False,125.0,0.0,0.0,0.0,0.0,D,16.0,D,18.0,-,0.0,-,0.0,-,0.0
+Zweihander,Colossal Sword,15.5,False,141.0,0.0,0.0,0.0,0.0,D,19.0,D,11.0,-,0.0,-,0.0,-,0.0
