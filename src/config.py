@@ -18,7 +18,7 @@ LETTERS = ["-", "E", "D", "C", "B", "A", "S"]
 L2I = {l: i for i, l in enumerate(LETTERS)}
 
 # ASSUMPTION: letter grade -> numeric scaling multiplier (varied in sensitivity.py)
-DEFAULT_MAPPING = {'-': 0.0, 'E': 0.209, 'D': 0.303, 'C': 0.543, 'B': 0.812, 'A': 1.062, 'S': 1.262}
+DEFAULT_MAPPING = {'-': 0.0, 'E': 0.19, 'D': 0.328, 'C': 0.558, 'B': 0.794, 'A': 1.044, 'S': 1.244}
 MAP_RANGES = [(0.05, 0.40), (0.20, 0.65), (0.40, 0.90), (0.60, 1.15), (0.80, 1.50), (1.00, 1.80)]  # E..S
 
 # ASSUMPTION: stat -> fraction of full scaling reached (soft-cap shape)
@@ -34,7 +34,7 @@ ELEMENT_MATRIX = [[1, 1, 0, 0],
 
 # ASSUMPTION: Fan-API attack values are +0; each upgrade level adds this fraction of base.
 UPGRADE_LEVEL = 25
-UPGRADE_PER_LEVEL = 0.0768
+UPGRADE_PER_LEVEL = 0.0756
 
 # ASSUMPTION / ILLUSTRATIVE infusions. Replace with wiki values before drawing conclusions.
 INFUSIONS = {
@@ -79,4 +79,4 @@ REGION_STAGE = {"limgrave": 0, "weeping": 1, "stormveil": 1, "liurnia": 2, "raya
                 "haligtree": 8, "elphael": 8, "farum azula": 8, "ashen": 9}
 DLC_STAGE = 11
 SOMBER_LEVEL = 10
-SOMBER_PER_LEVEL = 0.1963
+SOMBER_PER_LEVEL = 0.1931

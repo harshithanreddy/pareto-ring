@@ -1,6 +1,8 @@
 """How much do boss damage-type modifiers change the recommendations?
   python -m src.boss_effects --level 60            # hypothetical scenarios (x1.25 weak / x0.75 resistant: ASSUMED values)
   python -m src.boss_effects --level 60 --real     # real bosses that have non-neutral modifiers in your data
+Infusions are off by default, as in optimize.py and sensitivity.py. Pass --infusions to allow them.
+The "neutral, new samples" row re-runs the neutral boss with other random stat samples: it shows how much is sampling noise.
 Writes outputs/boss_effect.csv (or boss_effect_real.csv)"""
 import argparse
 import numpy as np
@@ -20,8 +22,9 @@ def describe(wk):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--level", type=int, default=60); ap.add_argument("--armor", type=float, default=15.0)
-    ap.add_argument("--min-vig", type=int, default=25); ap.add_argument("--k", type=int, default=300); ap.add_argument("--top", type=int, default=10)
+    ap.add_argument("--min-vig", type=int, default=25); ap.add_argument("--k", type=int, default=20000, help="random stat allocations; at 300 the best weapon of 4 to 6 classes moves by chance alone"); ap.add_argument("--top", type=int, default=10)
     ap.add_argument("--real", action="store_true", help="use bosses from bosses_clean.csv with non-neutral modifiers")
+    ap.add_argument("--infusions", action="store_true", help="allow infusions on every weapon (data cannot tell which are infusable)")
     a = ap.parse_args()
     table = sc.WeaponTable(load_weapons())
     scen = {"neutral": np.ones(5)}
@@ -33,8 +36,10 @@ def main():
     else:
         for t, n in NAMES.items(): scen[f"weak to {n} (x{WEAK_MULT:g})"] = np.where(np.array(DMG_TYPES) == t, WEAK_MULT, 1.0)
         for t, n in NAMES.items(): scen[f"resists {n} (x{RESIST_MULT:g})"] = np.where(np.array(DMG_TYPES) == t, RESIST_MULT, 1.0)
-    lbs = {name: leaderboard(Context(table, Boss(name, 4000, wk), a.level, armor_weight=a.armor, min_vig=a.min_vig), k=a.k, seed=0, top=10**6)
-           for name, wk in scen.items()}
+    board = lambda wk, seed=0: leaderboard(Context(table, Boss("", 4000, wk), a.level, armor_weight=a.armor, min_vig=a.min_vig,
+                                                   allow_infusions=a.infusions), k=a.k, seed=seed, top=10**6)
+    lbs = {name: board(wk) for name, wk in scen.items()}
+    scen["neutral, new samples"] = np.ones(5); lbs["neutral, new samples"] = board(np.ones(5), seed=1)
     base = lbs["neutral"].set_index("weapon").est_dps; base_leaders = by_category(lbs["neutral"]).set_index("category").weapon
     rows = []
     for name, lb in lbs.items():
@@ -46,7 +51,7 @@ def main():
                          top3=", ".join(lb.head(3).weapon)))
     R = pd.DataFrame(rows); R.to_csv(OUT / ("boss_effect_real.csv" if a.real else "boss_effect.csv"), index=False)
     pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 80)
-    print(f"Level {a.level}, {len(base)} feasible weapons. Spearman/overlap are vs the neutral boss.\n")
+    print(f"Level {a.level}, {len(base)} feasible weapons, infusions={a.infusions}, k={a.k}. Spearman/overlap are vs the neutral boss.\n")
     print(R.round(2).to_string(index=False))
     print("\n" + ("Modifiers come from wiki damage negations (1 - negation/100); physical = wiki 'Standard'." if a.real else
                   "Modifiers are assumed scenario values. Only weapons with elemental damage respond to non-physical modifiers."))

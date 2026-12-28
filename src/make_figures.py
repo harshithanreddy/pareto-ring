@@ -68,6 +68,8 @@ def sensitivity(no_speed_rho):
                           ("sensitivity_speed_runs.csv", "Attack speed\n+-25%", PURPLE)):
         if (OUT / f).exists(): bars.append((label, pd.read_csv(OUT / f).spearman.mean(), col))
         else: print(f"  (no {f})")
+    p = OUT / "sensitivity_no_speed.csv"
+    if no_speed_rho is None and p.exists(): no_speed_rho = pd.read_csv(p).spearman.mean()
     if no_speed_rho is not None: bars.append(("Attack speed\nignored", no_speed_rho, ORANGE))
     if not bars: print("skip sensitivity figure"); return
     fig, ax = plt.subplots(figsize=(9, 4.8))
@@ -81,7 +83,7 @@ def sensitivity(no_speed_rho):
 def boss_effect():
     p = OUT / "boss_effect_real.csv"
     if not p.exists(): print("skip boss-effect figure (run src.boss_effects --real)"); return
-    d = pd.read_csv(p); d = d[d.scenario != "neutral"].drop_duplicates("modifiers").sort_values("classes_with_new_leader")
+    d = pd.read_csv(p); d = d[~d.scenario.str.startswith("neutral")].drop_duplicates("modifiers").sort_values("classes_with_new_leader")
     fig, ax = plt.subplots(figsize=(9, 4.8)); n = int(d.n_classes.iloc[0])
     lab = [f"{s.split(',')[0][:22]}\n({m[:34]})" for s, m in zip(d.scenario, d.modifiers)]
     ax.barh(range(len(d)), d.classes_with_new_leader, color=PURPLE, edgecolor=NAVY, zorder=3)
@@ -92,6 +94,6 @@ def boss_effect():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--title", default="Margit, level 60")
-    ap.add_argument("--no-speed-rho", type=float, default=0.14, help="Spearman with speed ignored (printed by sensitivity, not saved to a file)")
+    ap.add_argument("--no-speed-rho", type=float, default=None, help="Spearman with speed ignored (read from outputs/sensitivity_no_speed.csv if not given)")
     a = ap.parse_args()
     pipeline(); validation(); pareto(a.title); sensitivity(a.no_speed_rho); boss_effect()

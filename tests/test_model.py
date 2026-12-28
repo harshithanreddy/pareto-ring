@@ -1,4 +1,5 @@
 import numpy as np, pandas as pd
+import pytest
 from src import scaling as sc
 from src.optimize import allocate, nondominated, Context, Boss, evaluate, run_optimization
 from src.clean import parse_hp, weakness_mults
@@ -64,3 +65,56 @@ def test_rank_shift_and_boss_modifier():
     sh = rank_shift(a, b)
     assert sh.iloc[0].weapon == "W1" and sh.iloc[0].rank_change >= 0      # fire-damage weapon rises vs a fire-weak boss
     assert a.est_dps.max() > b.est_dps.max()
+
+
+def _clean_table():
+    from src.optimize import load_weapons
+    return sc.WeaponTable(load_weapons())
+
+
+@pytest.mark.parametrize("infusions,two_hand", [(False, False), (True, False), (False, True)])
+def test_leaderboard_matches_a_plain_loop(infusions, two_hand):
+    """leaderboard() scores all allocations at once. This checks it against evaluating them one by one."""
+    from src.optimize import leaderboard, evaluate_stats
+    ctx = Context(_clean_table(), Boss(wk=np.array([0.9, 0.8, 0.8, 1, 0.6])), 60, min_vig=25, allow_infusions=infusions, two_hand=two_hand)
+    lb = leaderboard(ctx, k=60, seed=3, top=10**6).set_index("weapon")
+    st = [allocate(w, ctx.pool) for w in np.random.default_rng(3).dirichlet(np.full(6, 0.6), size=60) * 100]
+    want = {}
+    for wi, name in enumerate(ctx.table.names):
+        for ii in range(len(ctx.table.inf_names)):
+            for s in st:
+                r = evaluate_stats(ctx, wi, ii, s)
+                if r["short"] > 0 or r["ratio"] > 1 or r["bad_inf"] > 0: continue
+                want[name] = max(want.get(name, 0), r["dps"])
+    assert set(lb.index) == set(want)
+    assert all(abs(lb.est_dps[n] - v) < 0.051 for n, v in want.items())
+
+
+def test_boss_effects_leaves_infusions_off(monkeypatch, tmp_path):
+    """The first boss table was made with infusions switched on by mistake, unlike every other result."""
+    import src.boss_effects as be
+    seen = []
+    real = be.leaderboard
+    monkeypatch.setattr(be, "leaderboard", lambda ctx, **kw: seen.append(ctx.allow_infusions) or real(ctx, **{**kw, "k": 60}))
+    monkeypatch.setattr(be, "OUT", tmp_path); monkeypatch.setattr("sys.argv", ["boss_effects", "--real"])
+    be.main()
+    assert seen and not any(seen)
+
+
+def test_no_screened_build_beats_the_front():
+    """The search once settled on Meteoric Ore Blade although Grafted Dragon beat it on damage and health."""
+    from src.optimize import leaderboard, load_boss
+    ctx = Context(_clean_table(), load_boss("Margit"), 60, min_vig=25, allow_infusions=False)
+    front, _ = run_optimization(ctx, gens=60); lb = leaderboard(ctx, top=10**6)
+    for _, b in lb.iterrows():
+        assert not ((front.est_dps < b.est_dps) & (front.ehp <= b.ehp)).any(), b.weapon
+
+
+def test_front_matches_the_exact_search():
+    from src.exact_front import exact_front
+    from src.optimize import load_boss
+    ctx = Context(_clean_table(), load_boss("Margit"), 60, min_vig=25, allow_infusions=False)
+    front, _ = run_optimization(ctx, gens=60); x = exact_front(ctx)
+    for r in front.itertuples():                                        # nothing in the search result can beat the exact front
+        assert (x[x.ehp >= r.ehp - 1].est_dps.max()) >= r.est_dps - 0.15
+    assert abs(front.est_dps.max() - x.est_dps.max()) < 1               # and it reaches the same best damage

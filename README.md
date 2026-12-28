@@ -7,7 +7,7 @@ It cleans weapon and boss data, validates a transparent damage model against a c
 to return Pareto-optimal builds (estimated damage vs. survivability) for a chosen boss and level. A Streamlit demo
 shows the results. CPU only; the game is not needed.
 
-**Live demo:** [add your Streamlit link here after deploying]
+**Live demo:** <https://pareto-ring.streamlit.app/>
 
 > Unofficial fan project, not affiliated with FromSoftware or Bandai Namco. All outputs are **proxy estimates, not
 > in-game numbers**. See [Limitations](#limitations) before drawing conclusions.
@@ -17,23 +17,23 @@ shows the results. CPU only; the game is not needed.
 | Area | Result |
 | --- | --- |
 | Data | 305 weapons and 74 bosses after cleaning (31 of 104 unique boss rows dropped for unreadable HP; 8 boss entries set by hand from a wiki) |
-| Damage model | Held-out error vs. calculator **9.4% -> 5.3% MAPE** after calibrating the scaling-letter multipliers (42 spot-checks, 14 weapons, leave-one-weapon-out; in-sample 4.5%) |
-| Upgrade scaling | Standard +25 ~ 2.9x the +0 attack rating (7.2% error, n = 4); somber +10 ~ 3.0x (2.9%, n = 4) |
-| Robustness: scaling mapping | Rankings stable (Spearman 0.95 vs. 1.00 control; same top weapon in 100% of runs) while absolute damage varies 7.5% |
-| Robustness: attack speed | **Not stable** across classes (Spearman 0.77 at +-25%; 0.14 if speed is ignored), so recommendations are reported per weapon class (within-class Spearman 0.86; class leader unchanged in 84% of classes) |
-| Boss effect | Damage-type modifiers from wiki negations change the best weapon in up to 9 of 23 classes (Godskin Apostle); lightning weaknesses change nothing |
+| Damage model | Held-out error vs. calculator **8.6% -> 4.6% MAPE** after calibrating the scaling-letter multipliers (42 spot-checks, 14 weapons, leave-one-weapon-out; in-sample 3.9%) |
+| Upgrade scaling | Standard +25 ~ 2.9x the +0 attack rating (7.2% error, n = 4); somber +10 ~ 2.9x (3.1%, n = 4) |
+| Robustness: scaling mapping | Rankings stable (Spearman 0.96 vs. 1.00 control; same top weapon in 100% of runs) while absolute damage varies 9.1% |
+| Robustness: attack speed | **Not stable** across classes (Spearman 0.76 at +-25%; 0.10 if speed is ignored), so recommendations are reported per weapon class (within-class Spearman 0.85; class leader unchanged in 74% of classes) |
+| Boss effect | Damage-type modifiers from wiki negations change the best weapon in up to 10 of 23 classes (Godskin Apostle); lightning weaknesses change only 2 |
 | Boss archetypes | k-means k = 7 (silhouette 0.40); HDBSCAN 6 clusters, 1 noise point (silhouette 0.49) |
 | Difficulty proxy | Negative result: cross-validated R^2 below zero for all models (-0.47, -0.31, -0.16) |
 
-Example (Margit, level 60, Meteoric Ore Blade): raising vigor from 25 to 52 costs about 7% estimated damage rate
-and raises effective HP about 2.1x.
+Example (Margit, level 60, Grafted Dragon): moving points from strength and dexterity into vigor (25 to 38) and
+endurance (10 to 17) costs about 7% estimated damage rate and almost doubles effective HP.
 
 ## Quick start
 
 ```bash
 python -m venv .venv
 .venv\Scripts\Activate.ps1          # macOS/Linux: source .venv/bin/activate
-pip install -r requirements-dev.txt   # full pipeline; use requirements.txt for the demo only
+pip install -r requirements.txt
 ```
 Tested with: [paste the "Versions" line printed by `python -m src.check_repo`]
 
@@ -46,6 +46,7 @@ Tested with: [paste the "Versions" line printed by `python -m src.check_repo`]
 | 5. Validate damage model | `python -m src.validate --calibrate` | `validation_errors.csv`, `calibrated_mapping.json` |
 | 6. Upgrade multipliers | `python -m src.calibrate_upgrade` | `calibrated_upgrade.json` |
 | 7. Optimize | `python -m src.optimize --boss Margit --level 60` | `last_front.csv`, `last_leaderboard.csv`, `last_best_per_class.csv` |
+| 7b. Check the search | `python -m src.exact_front --boss Margit --level 60` | `exact_front.csv` |
 | 8. Sensitivity | `python -m src.sensitivity --boss Margit --level 60 --n 25` | `sensitivity_*.csv` |
 | 9. Boss effect | `python -m src.boss_effects --level 60 --real` | `boss_effect_real.csv` |
 | 10. Demo | `streamlit run app/streamlit_app.py` | |
@@ -58,12 +59,12 @@ steps 2-8 (results are meaningless).
 ## Deploy the demo (Streamlit Community Cloud)
 
 The demo needs only these files at run time: `data/processed/weapons_clean.csv`, `data/processed/bosses_clean.csv`,
-`data/somber_weapons.txt`, and optionally `outputs/boss_clusters.csv` (archetype labels). The calibrated values live in
+`data/somber_weapons.txt`. If `outputs/boss_clusters.csv` is there too, the app also shows archetype labels. The calibrated values live in
 `src/config.py`. Deployment does not read this README.
 
 1. Run `python -m src.check_repo` and `pytest -q`; fix anything flagged.
 2. Commit and push to GitHub: `git add .` then check `git ls-files` lists `data/processed/*.csv`, `data/somber_weapons.txt`,
-   `outputs/boss_clusters.csv` and `requirements.txt`, and does **not** list `data/raw/`.
+   and `requirements.txt`, and does **not** list `data/raw/`.
 3. At <https://share.streamlit.io>, sign in with GitHub and choose **Create app**. Select the repository and branch, set the
    main file path to `app/streamlit_app.py`, and under Advanced settings pick Python 3.12.
 4. Deploy. The first build takes a few minutes; an optimization run takes roughly 10-30 seconds on shared CPU, and the app
@@ -108,16 +109,17 @@ weakness multipliers. Calibrated values (`DEFAULT_MAPPING`, `UPGRADE_PER_LEVEL`,
 ```
 src/        pipeline modules (clean, scaling, optimize, validate, sensitivity, ...)
 app/        Streamlit demo
-tests/      unit tests (7)
+tests/      automated tests (13)
 data/       raw/ (not committed), processed/ (committed for the demo), manual inputs listed above
-outputs/    generated tables and checks (only boss_clusters.csv is committed)
+outputs/    generated tables and checks (not committed)
 ```
 
 ## Reproducibility
 
 Random seeds are fixed (optimizer seed 0; sensitivity uses shared stat samples with a re-seeded control). The `--min-vig`,
-`--infusions` and `--no-speed` options of `src.optimize` and `src.sensitivity` change the setting being studied; the
-headline numbers above use the defaults (minimum vigor 25, infusions off, speed factors on, armor 15 kg / 0.35 negation).
+`--infusions` and `--no-speed` options change the setting being studied; the
+headline numbers above use the defaults (minimum vigor 25, infusions off, speed factors on, armor 15 kg / 0.35 negation,
+20,000 random stat allocations per weapon).
 Record the data retrieval date and calculator patch (1.17) with any shared results.
 
 ## Licence

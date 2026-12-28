@@ -121,12 +121,19 @@ def _random_front(ctx, n=30000, seed=0):
 def _pymoo_genes(ctx, pop, gens, seed):
     from pymoo.core.problem import ElementwiseProblem
     from pymoo.algorithms.moo.nsga2 import NSGA2
-    from pymoo.operators.sampling.rnd import IntegerRandomSampling
     from pymoo.operators.crossover.sbx import SBX
     from pymoo.operators.mutation.pm import PM
     from pymoo.operators.repair.rounding import RoundingRepair
     from pymoo.optimize import minimize
     nW, nI = ctx.table.base.shape[:2]
+    # The weapon gene is a label, not a scale, so crossover rarely jumps to a better weapon and a purely random start can
+    # settle on the wrong one. Starting from each weapon's best screened build puts every weapon in the race.
+    start = _random_front(ctx, n=pop, seed=seed)
+    lb = leaderboard(ctx, seed=seed, top=10**6)
+    if len(lb):
+        by_name = {n: i for i, n in enumerate(ctx.table.names)}
+        seeds = np.column_stack([lb.weapon.map(by_name), lb.infusion.map(ctx.table.inf_names.index), lb[FREE_STATS] - STAT_MIN])
+        start = np.vstack([seeds, start[:max(0, pop - len(seeds))]]).astype(int)
 
     class P(ElementwiseProblem):
         def __init__(self):
@@ -138,7 +145,7 @@ def _pymoo_genes(ctx, pop, gens, seed):
             out["F"] = [-r["dps"], -r["ehp"]]
             out["G"] = [r["short"], r["ratio"] - 1.0, r["bad_inf"]]
 
-    algo = NSGA2(pop_size=pop, sampling=IntegerRandomSampling(),
+    algo = NSGA2(pop_size=pop, sampling=start,
                  crossover=SBX(prob=0.9, eta=15, vtype=float, repair=RoundingRepair()),
                  mutation=PM(eta=20, vtype=float, repair=RoundingRepair()), eliminate_duplicates=True)
     res = minimize(P(), algo, ("n_gen", gens), seed=seed, verbose=False)
@@ -182,22 +189,28 @@ def _row(ctx, wi, ii, r):
                 equip_ratio=round(r["ratio"], 3))
 
 
-def leaderboard(ctx, k=300, seed=0, top=15):
+def leaderboard(ctx, k=20000, seed=0, top=15):
     """Best feasible build per weapon (max est_dps) under the same constraints, from k random sparse allocations.
     Gives weapon variety that a single Pareto front can hide. Heuristic search: treat as a screening tool."""
     rng = np.random.default_rng(seed)
-    stats = [allocate(w, ctx.pool) for w in rng.dirichlet(np.full(6, 0.6), size=k) * 100]
+    stats = np.array([allocate(w, ctx.pool) for w in rng.dirichlet(np.full(6, 0.6), size=k) * 100])
+    stats = stats[stats[:, 0] >= ctx.min_vig]
+    if not len(stats): return pd.DataFrame()
+    have = np.column_stack([stats[:, 2:], np.full(len(stats), STAT_MIN)]).astype(float)   # arcane fixed at 10
+    if ctx.two_hand: have[:, 0] = np.minimum(99, np.floor(have[:, 0] * 1.5))
+    grown, load = sc.growth(have[:, :4]), np.interp(stats[:, 1], END_X, END_Y)
     nW, nI = ctx.table.base.shape[:2]
     best = []
-    for wi in range(nW):
-        top_r = None
+    for wi in range(nW):                       # every allocation is scored at once, so a large k stays quick
+        ok = (have >= ctx.table.req[wi]).all(axis=1) & (ctx.table.weight[wi] + ctx.armor_weight <= load)
+        if not ok.any(): continue
+        fit, pick = stats[ok], None
         for ii in range(nI):
-            if ii > 0 and not ctx.allow_infusions: break
-            for st in stats:
-                r = evaluate_stats(ctx, wi, ii, st)
-                if r["short"] > 0 or r["ratio"] > 1.0: continue
-                if top_r is None or r["dps"] > top_r[2]["dps"]: top_r = (wi, ii, r)
-        if top_r: best.append(_row(ctx, *top_r))
+            if ii > 0 and (not ctx.allow_infusions or ctx.table.somber[wi]): break
+            dmg = (1 + (ctx.k[wi, ii] * grown[ok]) @ sc.M.T) @ (ctx.table.base[wi, ii] * ctx.boss.wk)
+            j = int(dmg.argmax())
+            if pick is None or dmg[j] > pick[0]: pick = (dmg[j], ii, fit[j])
+        best.append(_row(ctx, wi, pick[1], evaluate_stats(ctx, wi, pick[1], pick[2])))
     df = pd.DataFrame(best)
     return df.sort_values("est_dps", ascending=False).head(top).reset_index(drop=True) if len(df) else df
 
